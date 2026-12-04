@@ -47,3 +47,15 @@ Don't reuse these.
 - Chemistry, PMT ...Calculations (Set-A2): Q5(b)
 - Note: the three PMT chemistry calculation PDFs are now nearly used up; future chemistry tests need other sources.
 - Biology, Business, English, Computer Science: none (school end-of-term exams that week)
+
+## Week 5 (7–11 Dec 2026; built from the 23–26 Nov scheme)
+- Maths, PMT Inequalities (H): Q1(b), Q6(a), Q6(b), Q7(a), Q7(b), Q8(c)(i), Q8(c)(ii), Q9, Q12(a), Q12(b), Q18(b), Q18(c)
+- Physics, November 2021 Paper 2P: Q3(a), Q3(b)(i)–(iv)
+- Physics, January 2023 Paper 1P: Q11(a)(i), Q11(a)(ii)
+- Physics, June 2021 Paper 2P: Q5(a)
+- Chemistry, June 2025 Paper 1C: Q4(b)(i), Q4(b)(ii), Q4(c), Q5(b)(i), Q6(e)(ii), Q6(e)(iii), Q9(b)
+- Chemistry, June 2024 Paper 1C: Q4(a)(i)–(iii), Q6(c)(ii)
+- Business, June 2025 Paper 1: Q1(a)(iv), Q1(b), Q2(a), Q3(e)
+- Business, November 2024 Paper 1: Q1(c), Q1(f), Q2(e)
+- English, November 2024 Paper 1: Q4 (The Danger of a Single Story)
+- Biology: none (school end-of-term exam); Computer Science: none (Perse coding practice)
